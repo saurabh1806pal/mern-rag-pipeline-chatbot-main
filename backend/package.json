@@ -12,7 +12,7 @@
     "rag-pipeline",
     "build your own chatbot"
   ],
-  "author": "Shaikh Imran",
+  "author": "Saurabh Pal",
   "license": "ISC",
   "description": "RAG pipeline for building your own chatbot",
   "dependencies": {
